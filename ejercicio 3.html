@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1 = Number(prompt("ingrese un numero"));
+        let num2 = Number(prompt("ingrese otro numero"));
+        let operador = prompt("ingrese un operador (+,-,*,/,%)");
+
+        let resultado;
+
+        resultado =
+        operador == "+" ? num1 + num2:
+        operador == "-" ? num1 - num2:
+        operador == "*" ? num1 * num2:
+        operador == "/" && num2 !== 0 ? num1 / num2:
+        operador == "%" && num2 !== 0 ? num1 % num2:
+        "no se puede dividir por cero o el operador es incorrecto";
+
+        console.log("el resultado es:" + resultado);
+        document.write("el resultado es:" + resultado);        
+    </script>
+</body>
+</html>
